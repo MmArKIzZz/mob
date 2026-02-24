@@ -117,7 +117,7 @@ class HomePage extends StatelessWidget {
             ),
             Padding(
               padding: const EdgeInsets.only(bottom: 12),
-              child: Text('© МИИГАиК, 2025',
+              child: Text('© МИИГАиК, 2026',
                   style: TextStyle(color: Colors.grey[500], fontSize: 13)),
             ),
           ],
