@@ -139,7 +139,7 @@ class _DirectPageState extends State<DirectPage> {
                                 decoration: _dec('СС', suf: '"'))),
                       ]),
                       const SizedBox(height: 24),
-                      // Кнопки
+
                       Row(children: [
                         Expanded(
                           child: ElevatedButton(
@@ -167,7 +167,7 @@ class _DirectPageState extends State<DirectPage> {
                         ),
                       ]),
                       const SizedBox(height: 28),
-                      // Результат
+
                       if (_res.isNotEmpty)
                         Card(
                           elevation: 0,

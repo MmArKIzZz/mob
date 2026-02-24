@@ -1,6 +1,6 @@
 name: flutter_application_1
 description: "Геодезический калькулятор"
-publish_to: 'none'
+
 version: 1.0.0+1
 
 environment:

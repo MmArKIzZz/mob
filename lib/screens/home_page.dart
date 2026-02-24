@@ -18,7 +18,7 @@ class HomePage extends StatelessWidget {
       if (await canLaunchUrl(uri)) {
         await launchUrl(uri, mode: LaunchMode.externalApplication);
       } else {
-        // Если не сработал externalApplication, пробуем универсальный метод
+
         await launchUrl(uri);
       }
     } catch (e) {
@@ -44,7 +44,7 @@ class HomePage extends StatelessWidget {
             onPressed: () => Scaffold.of(ctx).openDrawer(),
           ),
         ),
-        // 👇 1. ИЗМЕНЕНО В ШАПКЕ
+
         title: const Text('Geodesy Cal'),
         centerTitle: true,
         actions: [

@@ -97,7 +97,7 @@ class _GmsPageState extends State<GmsPage> {
     );
   }
 
-  // ── Вспомогательные виджеты ──
+
 
   Widget _field(TextEditingController c, String label, String suffix,
       {bool decimal = false}) {
