@@ -1,18 +1,12 @@
 import 'dart:math';
 
 class GeoMath {
-  // ──────────────────────────────────────────────
-  // Метод 1. ГМС → десятичные градусы
-  // ──────────────────────────────────────────────
+
   static double gmsToDeg(int gg, int mm, double ss) {
     double sign = gg < 0 ? -1.0 : 1.0;
     return sign * (gg.abs() + mm / 60.0 + ss / 3600.0);
   }
 
-  // ──────────────────────────────────────────────
-  // Метод 2. Десятичные градусы → ГМС
-  // Возвращает [градусы, минуты, секунды]
-  // ──────────────────────────────────────────────
   static List<double> degToGms(double deg) {
     double absDeg = deg.abs();
     int gg = absDeg.floor();
@@ -20,10 +14,10 @@ class GeoMath {
     int mm = minFull.floor();
     double ss = (minFull - mm) * 60.0;
 
-    // Округление до 2 знаков для устранения артефактов double
+
     ss = (ss * 100).round() / 100.0;
 
-    // Обработка переполнения после округления
+
     if (ss >= 60.0) {
       ss -= 60.0;
       mm += 1;
@@ -37,9 +31,7 @@ class GeoMath {
     return [sign * gg, mm.toDouble(), ss];
   }
 
-  // ──────────────────────────────────────────────
-  // Метод 3. Прямая геодезическая задача (ПГЗ)
-  // ──────────────────────────────────────────────
+
   static Map<String, double> directProblem(
     double xa,
     double ya,
@@ -62,9 +54,7 @@ class GeoMath {
     };
   }
 
-  // ──────────────────────────────────────────────
-  // Метод 4. Обратная геодезическая задача (ОГЗ)
-  // ──────────────────────────────────────────────
+
   static Map<String, dynamic> inverseProblem(
     double xa,
     double ya,
@@ -75,7 +65,7 @@ class GeoMath {
     double deltaY = yb - ya;
     double d = sqrt(deltaX * deltaX + deltaY * deltaY);
 
-    // Совпадающие точки
+   
     if (d < 1e-10) {
       return {
         'd': 0.0,

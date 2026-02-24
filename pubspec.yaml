@@ -9,7 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  # 👇 ВОТ ЭТА СТРОКА ОБЯЗАТЕЛЬНА
+
   url_launcher: ^6.3.1
 
 dev_dependencies:
